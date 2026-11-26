@@ -37,11 +37,11 @@ This project analyzes Superstore sales data using Microsoft Excel to evaluate bu
 
 ## Dashboard Preview
 
-![Superstore Sales Dashboard](dashboard.png)
+![Superstore Sales Dashboard](Dashboard.PNG)
 
 ## Project Files
 - `Superstore_Sales_Performance_Analysis_Final.xlsx` — Excel workbook containing the analysis, PivotTables, KPIs, dashboard, and business insights.
-- `Dashboard.png` — Screenshot of the interactive dashboard.
+- `Dashboard.PNG` — Screenshot of the interactive dashboard.
 
 ## Conclusion
 The analysis highlights differences in profitability across regions, customer segments, and discount levels. The findings can help identify areas requiring further investigation and support better pricing and discount decisions.
